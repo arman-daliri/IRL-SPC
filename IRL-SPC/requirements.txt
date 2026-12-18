@@ -1,0 +1,10 @@
+# IRL-SPC - runtime dependencies
+# No strict version pinning; developed against recent releases of each package.
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+lime
+matplotlib
+openpyxl
